@@ -123,6 +123,13 @@ Louise David, Felicitas Biwer, Rik Crutzen, Anique de Bruin이 2026년 9월 19�
 
 **안내:** 뉴로시민은 공익 학습·뇌과학 리터러시 아카이브이며, 이 글은 개인의 학습장애나 주의력 문제에 대한 진단·치료 안내가 아닙니다. 대표 이미지는 실제 연구 참여자가 아닌 가상의 대학생을 표현한 설명용 생성 이미지입니다.
 
+<style>
+/* This article only: keep its long Korean question legible. */
+.post-hero h1 { font-size: clamp(2rem, 4.2vw, 3.5rem); line-height: 1.2; word-break: keep-all; overflow-wrap: break-word; }
+.post-content h2, .post-content h3 { word-break: keep-all; }
+@media (min-width: 761px) { .post-content th:first-child, .post-content td:first-child { min-width: 7em; word-break: keep-all; } }
+</style>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
