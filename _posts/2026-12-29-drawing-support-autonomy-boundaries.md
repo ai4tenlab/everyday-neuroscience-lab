@@ -1,7 +1,7 @@
 ---
 title: "그림 그리는 아이, 도움을 줄여야 할까요? 지원과 간섭을 구분하는 법"
 date: "2026-12-29 21:19:10 +0900"
-last_modified_at: "2026-12-29 21:19:10 +0900"
+last_modified_at: "2026-12-29 21:25:46 +0900"
 category: "Neuroscience Literacy"
 neuro_custom_schema: true
 tags: ["학습과학", "자기효능감", "부모교육", "과학 리터러시"]
@@ -118,10 +118,13 @@ Taiyu Nie, Kuan-Chun Tsai, Jun Wu가 2026년 2월 17일 PLOS ONE에 발표한 �
 
 **근거 확인일:** 2026년 12월 29일 21:19:10 KST.
 
+**최종 수정일:** 2026년 12월 29일 21:25:46 KST.
+
 **안내:** 뉴로시민은 공익 학습·뇌과학 리터러시 아카이브입니다. 이 글은 아이의 심리 상태나 발달을 진단하는 안내가 아닙니다. 대표 이미지는 실제 연구 참여자가 아닌 가상의 인물을 표현한 설명용 생성 이미지입니다.
 
 <style>
 .post-hero h1 { font-size: clamp(2rem, 4.2vw, 3.5rem); line-height: 1.2; word-break: keep-all; overflow-wrap: break-word; }
+.post-hero .description { word-break: keep-all; overflow-wrap: break-word; }
 .post-content h2, .post-content h3 { word-break: keep-all; }
 @media (min-width: 761px) { .post-content th:first-child, .post-content td:first-child { min-width: 7em; word-break: keep-all; } }
 </style>
@@ -133,7 +136,7 @@ Taiyu Nie, Kuan-Chun Tsai, Jun Wu가 2026년 2월 17일 PLOS ONE에 발표한 �
   "headline": "그림 그리는 아이, 도움을 줄여야 할까요? 지원과 간섭을 구분하는 법",
   "description": "아이가 그림에 몰입하려면 어른의 도움을 줄여야 할까요? 중국 초등학생 592명의 설문 연구를 바탕으로 지원과 참여의 관계, 작은 조절효과를 읽는 법을 설명합니다. 칭찬의 해로움을 입증한 실험은 아니라는 한계를 짚고, 아이의 선택을 존중하는 대화 점검표를 제안합니다.",
   "datePublished": "2026-12-29T21:19:10+09:00",
-  "dateModified": "2026-12-29T21:19:10+09:00",
+  "dateModified": "2026-12-29T21:25:46+09:00",
   "author": {"@type": "Organization", "name": "뉴로시민 편집부 · Viki"},
   "publisher": {"@type": "Organization", "name": "뉴로시민 | Everyday Neuroscience Lab", "url": "https://ai4tenlab.github.io/everyday-neuroscience-lab/"},
   "url": "https://ai4tenlab.github.io/everyday-neuroscience-lab/2026/12/29/drawing-support-autonomy-boundaries/",
