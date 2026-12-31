@@ -1,7 +1,7 @@
 ---
 title: "맞춤형 시험이면 덜 불안할까요? 적응형 평가를 읽는 법"
 date: "2026-12-31 18:35:16 +0900"
-last_modified_at: "2026-12-31 18:35:16 +0900"
+last_modified_at: "2026-12-31 18:44:52 +0900"
 category: "Neuroscience Literacy"
 neuro_custom_schema: true
 tags: ["학습과학", "평가", "부모교육", "과학 리터러시"]
@@ -124,6 +124,7 @@ image_alt: "가상의 한국인 학생이 노트북 옆에서 교사와 차분�
 
 <style>
 .post-hero h1 { word-break: keep-all; overflow-wrap: anywhere; }
+.post-content h2, .post-content h3, .related-posts h2, .related-posts h3 { word-break: keep-all; overflow-wrap: break-word; }
 .post-content table { display: block; max-width: 100%; overflow-x: auto; }
 @media (max-width: 600px) { .post-hero h1 { font-size: 1.9rem; } }
 </style>
@@ -135,7 +136,7 @@ image_alt: "가상의 한국인 학생이 노트북 옆에서 교사와 차분�
   "headline": "맞춤형 시험이면 덜 불안할까요? 적응형 평가를 읽는 법",
   "description": "아이 수준에 맞춰 문제가 바뀌는 시험이면 긴장도 줄어들까요? 적응형 평가에 관한 6개 보고서의 검토를 바탕으로 동기·불안·점수의 차이를 읽습니다. 평균 효과와 불확실성을 구분하고, 부모와 교사가 검사 전에 확인할 설명·연습·점수 해석 기준을 제안합니다.",
   "datePublished": "2026-12-31T18:35:16+09:00",
-  "dateModified": "2026-12-31T18:35:16+09:00",
+  "dateModified": "2026-12-31T18:44:52+09:00",
   "author": {"@type": "Organization", "name": "뉴로시민 편집부 · Viki"},
   "publisher": {"@type": "Organization", "name": "뉴로시민 | Everyday Neuroscience Lab", "url": "https://ai4tenlab.github.io/everyday-neuroscience-lab/"},
   "mainEntityOfPage": "https://ai4tenlab.github.io/everyday-neuroscience-lab/2026/12/31/adaptive-testing-anxiety-boundaries/",
