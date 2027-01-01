@@ -1,6 +1,7 @@
 ---
 title: "공부 전 운동, 더 힘들게 할수록 집중이 잘될까요?"
 date: "2027-01-01 21:47:43 +0900"
+last_modified_at: "2027-01-01 21:53:55 +0900"
 category: "Neuroscience Literacy"
 neuro_custom_schema: true
 tags: ["학습과학", "운동과 인지", "작업기억", "과학 리터러시"]
@@ -35,6 +36,8 @@ Alicia M. Goodwill 연구진의 논문은 건강한 청년의 일회성 자전�
 두 조건의 본운동 시간은 20분으로 맞췄습니다. 중강도 조건에서는 자전거를 계속 탔고, 고강도 조건에서는 힘을 높여 타는 구간과 가볍게 타는 회복 구간을 번갈아 실시했습니다. 연구진은 사전 체력 검사로 측정한 최대심박수를 사용해 강도를 조절했습니다. 이 실험 절차를 그대로 따라 하라는 생활 운동 안내는 아닙니다.[2]
 
 분석 인원도 조건마다 달랐습니다. 중강도 조건에서는 운동 전 젖산값이 높은 2명을 측정 관련 이상값으로 제외해 53명, 고강도 조건에서는 강도 설정의 기술적 문제로 1명을 제외해 54명을 분석했습니다. 55명이라는 참여자 수와 각 조건의 최종 분석 인원을 구분해야 합니다.[2]
+
+모바일에서는 표를 좌우로 밀어 나머지 열을 확인할 수 있습니다.
 
 | 연구에서 확인할 항목 | 이번 실험의 범위 | 일상에 옮길 때의 경계 |
 |---|---|---|
@@ -125,6 +128,7 @@ Alicia M. Goodwill 연구진의 논문은 건강한 청년의 일회성 자전�
 
 <style>
 .post-hero h1 { word-break: keep-all; overflow-wrap: anywhere; }
+.post-hero .description, .post-content p, .post-content li, .post-content th, .post-content td { word-break: keep-all; overflow-wrap: anywhere; }
 .post-content h2, .post-content h3, .related-posts h2, .related-posts h3 { word-break: keep-all; overflow-wrap: break-word; }
 .post-content table { display: block; max-width: 100%; overflow-x: auto; }
 @media (max-width: 600px) { .post-hero h1 { font-size: 1.9rem; } }
@@ -137,7 +141,7 @@ Alicia M. Goodwill 연구진의 논문은 건강한 청년의 일회성 자전�
   "headline": "공부 전 운동, 더 힘들게 할수록 집중이 잘될까요?",
   "description": "공부 전 운동을 더 힘들게 하면 머리도 더 잘 돌아갈까요? 건강한 청년의 자전거 운동 연구를 통해 고강도·중강도 비교와 젖산 관련 분석을 구분합니다. 기억 과제와 주의 조절 과제의 차이, 연습 효과와 연구 한계, 일상에서 운동 계획을 세울 때 확인할 점을 설명합니다.",
   "datePublished": "2027-01-01T21:47:43+09:00",
-  "dateModified": "2027-01-01T21:47:43+09:00",
+  "dateModified": "2027-01-01T21:53:55+09:00",
   "author": {"@type": "Organization", "name": "뉴로시민 편집부 · Viki"},
   "publisher": {"@type": "Organization", "name": "뉴로시민 | Everyday Neuroscience Lab", "url": "https://ai4tenlab.github.io/everyday-neuroscience-lab/"},
   "mainEntityOfPage": "https://ai4tenlab.github.io/everyday-neuroscience-lab/2027/01/01/exercise-intensity-learning-boundaries/",
