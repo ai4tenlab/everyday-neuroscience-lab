@@ -110,13 +110,13 @@ Xiaonan L. Liu가 2026년 12월 13일 *npj Science of Learning*에 공개한 글
 1. Liu, X. L. (2026). *Retrieval practice and targeted memory reactivation: a state-gated reactivation framework for memory consolidation*. npj Science of Learning. 2026년 12월 13일 온라인 공개. 논문 유형은 Perspective입니다. [학술지 논문 페이지](https://www.nature.com/articles/s41539-026-00468-w)
 2. 같은 논문의 [공개 전문 PDF(Article in Press)](https://www.nature.com/articles/s41539-026-00468-w_reference.pdf). 인출·수면 TMR 비교, 기억 접근성과 안정성의 구분, 미검증 가설, 교육적 함의와 자료 공개 항목을 확인했습니다. 두 링크는 같은 논문이며 독립된 반복 검증 두 건이 아닙니다.
 
-**근거 확인일: 2027년 1월 2일 19:25:04 KST.** 이후 최종 편집본이나 관련 근거가 갱신될 수 있습니다.
+**근거 확인일: 2027년 1월 2일 19:25:04 KST.** 화면 표현 최종 점검: 2027년 1월 2일 19:30:12 KST. 이후 최종 편집본이나 관련 근거가 갱신될 수 있습니다.
 
 <style>
 .post-hero h1 { font-size: clamp(1.8rem, 4vw, 2.65rem); word-break: keep-all; overflow-wrap: break-word; }
-.post-content h2, .post-content h3 { word-break: keep-all; overflow-wrap: break-word; }
+.post-content h2, .post-content h3, .post-hero .description { word-break: keep-all; overflow-wrap: break-word; }
 </style>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","headline":"잠잘 때 영어를 틀어 놓으면 복습을 대신할까요?","description":"수면 중 기억 단서 실험과 깨어서 하는 인출 연습을 구분하고, 관점 논문의 가설과 일상 복습 제안의 한계를 설명합니다.","datePublished":"2027-01-02T19:25:04+09:00","dateModified":"2027-01-02T19:25:04+09:00","author":{"@type":"Organization","name":"뉴로시민 편집부 · Viki"},"publisher":{"@type":"Organization","name":"뉴로시민 | Everyday Neuroscience Lab"},"image":"https://ai4tenlab.github.io/everyday-neuroscience-lab/assets/images/thumbnails/2027-01-02-retrieval-sleep-audio-boundaries-v1.png","url":"https://ai4tenlab.github.io/everyday-neuroscience-lab/2027/01/02/retrieval-sleep-audio-boundaries/","mainEntityOfPage":"https://ai4tenlab.github.io/everyday-neuroscience-lab/2027/01/02/retrieval-sleep-audio-boundaries/","inLanguage":"ko-KR","citation":["https://www.nature.com/articles/s41539-026-00468-w","https://www.nature.com/articles/s41539-026-00468-w_reference.pdf"]}
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"잠잘 때 영어를 틀어 놓으면 복습을 대신할까요?","description":"수면 중 기억 단서 실험과 깨어서 하는 인출 연습을 구분하고, 관점 논문의 가설과 일상 복습 제안의 한계를 설명합니다.","datePublished":"2027-01-02T19:25:04+09:00","dateModified":"2027-01-02T19:30:12+09:00","author":{"@type":"Organization","name":"뉴로시민 편집부 · Viki"},"publisher":{"@type":"Organization","name":"뉴로시민 | Everyday Neuroscience Lab"},"image":"https://ai4tenlab.github.io/everyday-neuroscience-lab/assets/images/thumbnails/2027-01-02-retrieval-sleep-audio-boundaries-v1.png","url":"https://ai4tenlab.github.io/everyday-neuroscience-lab/2027/01/02/retrieval-sleep-audio-boundaries/","mainEntityOfPage":"https://ai4tenlab.github.io/everyday-neuroscience-lab/2027/01/02/retrieval-sleep-audio-boundaries/","inLanguage":"ko-KR","citation":["https://www.nature.com/articles/s41539-026-00468-w","https://www.nature.com/articles/s41539-026-00468-w_reference.pdf"]}
 </script>
